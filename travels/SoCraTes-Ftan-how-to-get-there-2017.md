@@ -12,7 +12,7 @@
 
 
 ### Bus you need ### 
-[[4-Bus-you-need.jpg "Bus you need")
+[[4-Bus-you-need.jpg]]
 
 ### The final bus stop ###
 [[5-The-final-bus-stop.jpg]]
