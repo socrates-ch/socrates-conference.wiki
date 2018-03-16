@@ -1,4 +1,4 @@
-### USL / Alignment Trap
+### USL / Alignment Trap (Oliver Nautsch)
 
 * http://www.perfdynamics.com/Manifesto/USLscalability.html
 * http://www.bain.com/publications/articles/avoiding-the-alignment-trap-in-it.aspx
