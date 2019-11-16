@@ -4,7 +4,7 @@ All you want to know about Socrates CH.. &lt; <http://www.socrates-ch.org/> &gt;
 
 ## Hashtags
 
-![IMG 20190329 095230](IMG_20190329_095230.jpg)
+[[IMG_20190329_095230.jpg]]
 
 -   <https://twitter.com/SoCraTes_CH>
 
@@ -18,11 +18,11 @@ All you want to know about Socrates CH.. &lt; <http://www.socrates-ch.org/> &gt;
 
 ## Tag 1
 
-![Image from iOS](Image%20from%20iOS.jpg)
+[[Image%20from%20iOS.jpg]]
 
 ### Conascense
 
-[Conascense.pdf](Conascense.pdf)
+[[Conascense.pdf]]
 
 ### DocOps
 
@@ -51,17 +51,17 @@ GitHub
 DocOps-Method/DocOps
 The source code of the website <https://docops.info> - DocOps-Method/DocOps
 
-![IMG 20190330 073215 4](IMG_20190330_073215_4.jpg)
+[[IMG_20190330_073215_4.jpg]]
 
-![IMG 20190330 072755 6](IMG_20190330_072755_6.jpg)
+[[IMG_20190330_072755_6.jpg]]
 
-![IMG 20190330 072808 1](IMG_20190330_072808_1.jpg)
+[[IMG_20190330_072808_1.jpg]]
 
-![IMG 20190330 072802 0](IMG_20190330_072802_0.jpg)
+[[IMG_20190330_072802_0.jpg]]
 
 ### Object oriented design
 
-[CRC.pdf](CRC.pdf)
+[[CRC.pdf]]
 
 <https://www.goodreads.com/book/show/1694645>
 
@@ -78,15 +78,15 @@ Partial ContentsChapter 1: What Does It Mean to Be Object-Oriented, Anyway?1.1 E
 
 ### Some impressions of the day
 
-![IMG 20190329 113457](IMG_20190329_113457.jpg)
+[[IMG_20190329_113457.jpg]]
 
-![IMG 20190329 114445](IMG_20190329_114445.jpg)
+[[IMG_20190329_114445.jpg]]
 
-![IMG 20190329 153321](IMG_20190329_153321.jpg)
+[[IMG_20190329_153321.jpg]]
 
 ## Tag 2
 
-![Image from iOS (3)](Image%20from%20iOS%20(3).jpg)
+[[Image%20from%20iOS%20(3).jpg]]
 
 ### Situational Leadership
 
@@ -115,11 +115,11 @@ Created with CodeSandbox. Contribute to anteloe/GraphQL-Workshop development by 
 
 ### No Enterprise, just get shit done
 
-![IMG 20190330 124038](IMG_20190330_124038.jpg)
+[[IMG_20190330_124038.jpg]]
 
 ### Actor Systems
 
-![IMG 20190330 160039](IMG_20190330_160039.jpg)
+[[IMG_20190330_160039.jpg]]
 
 ### Rewriting Software
 
@@ -130,7 +130,7 @@ A new take on the age-old question: Should you rewrite from scratch, or is that 
 
 ### event sourcing/journal and snapshots in akka
 
-![IMG 20190330 160257](IMG_20190330_160257.jpg)
+[[IMG_20190330_160257.jpg]]
 
 ### Create a Vue.js app
 
@@ -150,11 +150,11 @@ GitHub
 xquest-lang/xquest-lang
 DSL for xQuest language. Contribute to xquest-lang/xquest-lang development by creating an account on GitHub.
 
-![Image from iOS (5)](Image%20from%20iOS%20(5).jpg)
+[[Image%20from%20iOS%20(5).jpg]]
 
-![Image from iOS (6)](Image%20from%20iOS%20(6).jpg)
+[[Image%20from%20iOS%20(6).jpg]]
 
-![Image from iOS (7)](Image%20from%20iOS%20(7).jpg)
+[[Image%20from%20iOS%20(7).jpg]]
 
 ### Refactoring Golf
 
@@ -190,7 +190,7 @@ Ever find yourself writing the same code over and over again? In this article, J
 
 ### Last proper dinner, sun, ski, learning and fun!
 
-![IMG 20190331 131324](IMG_20190331_131324.jpg)
+[[IMG_20190331_131324.jpg]]
 
 ## Log
 
@@ -295,14 +295,14 @@ DSC\_0370.JPG
 
 Girolamo Marroccoli \[09:48 Uhr\]
 
-![Image from iOS](Image%20from%20iOS.jpg)
+[Image from iOS](Image%20from%20iOS.jpg]]
 
 Image from iOS
 
 Marko Umek \[09:49 Uhr\]
 image::Image from iOS (1).jpg\[\]
 
-![Image from iOS (2)](Image%20from%20iOS%20(2).jpg)
+[Image from iOS (2)](Image%20from%20iOS%20(2).jpg]]
 
 Pedro Santos \[09:52 Uhr\]
 Conascense session slides
