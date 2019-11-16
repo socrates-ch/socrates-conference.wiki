@@ -18,7 +18,7 @@ All you want to know about Socrates CH.. &lt; <http://www.socrates-ch.org/> &gt;
 
 ## Tag 1
 
-[[Image%20from%20iOS.jpg]]
+[[Image_from_iOS.jpg]]
 
 ### Conascense
 
@@ -86,7 +86,7 @@ Partial ContentsChapter 1: What Does It Mean to Be Object-Oriented, Anyway?1.1 E
 
 ## Tag 2
 
-[[Image%20from%20iOS%20(3).jpg]]
+[[Image_from_iOS_(3).jpg]]
 
 ### Situational Leadership
 
@@ -150,11 +150,11 @@ GitHub
 xquest-lang/xquest-lang
 DSL for xQuest language. Contribute to xquest-lang/xquest-lang development by creating an account on GitHub.
 
-[[Image%20from%20iOS%20(5).jpg]]
+[[Image_from_iOS_(5).jpg]]
 
-[[Image%20from%20iOS%20(6).jpg]]
+[[Image_from_iOS_(6).jpg]]
 
-[[Image%20from%20iOS%20(7).jpg]]
+[[Image_from_iOS_(7).jpg]]
 
 ### Refactoring Golf
 
@@ -295,14 +295,14 @@ DSC\_0370.JPG
 
 Girolamo Marroccoli \[09:48 Uhr\]
 
-[Image from iOS](Image%20from%20iOS.jpg]]
+[Image from iOS](Image_from_iOS.jpg]]
 
 Image from iOS
 
 Marko Umek \[09:49 Uhr\]
 image::Image from iOS (1).jpg\[\]
 
-[Image from iOS (2)](Image%20from%20iOS%20(2).jpg]]
+[Image from iOS (2)](Image_from_iOS_(2).jpg]]
 
 Pedro Santos \[09:52 Uhr\]
 Conascense session slides
