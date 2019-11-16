@@ -20,4 +20,4 @@ Newsletter:
 
 # Previous years
 
-* [[2017|z2017-Home]]
+* none
