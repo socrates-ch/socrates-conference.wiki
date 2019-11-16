@@ -53,7 +53,7 @@ _patbaumgartner_
 _oliver31_
 * (Why) does everyone think their problems are unique?  [[why-does-everyone-think-their-problems-are-unique.jpg]]
 * Eric Evans - Strategic Design [[strategic-design.jpg]]
-* Introduction to mutation testing [Presentation-Mutation-Testing.pdf](Presentation-Mutation-Testing.pdf)
+* Introduction to mutation testing [Presentation-Mutation-Testing.pdf](/socrates-ch/socrates-conference/wiki/results/2017/Presentation-Mutation-Testing.pdf)
 * Symptoms of a broken Team  [[symptoms-of-a-broken-team.jpg]]
 * How to fix broken teams  [[how-to-fix-broken-teams.jpg]]
 * Improve team performance [[improve-team-performance.jpg]]
