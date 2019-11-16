@@ -22,7 +22,7 @@ All you want to know about Socrates CH.. &lt; <http://www.socrates-ch.org/> &gt;
 
 ### Conascense
 
-[Conascense.pdf](Conascense.pdf)
+[Conascense.pdf](/socrates-ch/socrates-conference/wiki/results/2019/Conascense.pdf)
 
 ### DocOps
 
@@ -61,7 +61,7 @@ The source code of the website <https://docops.info> - DocOps-Method/DocOps
 
 ### Object oriented design
 
-[CRC.pdf](CRC.pdf)
+[CRC.pdf](/socrates-ch/socrates-conference/wiki/results/2019/CRC.pdf)
 
 <https://www.goodreads.com/book/show/1694645>
 
