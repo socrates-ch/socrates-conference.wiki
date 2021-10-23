@@ -1,6 +1,6 @@
 ### Welcome to the [SoCraTes Conference Switzerland](http://socrates-ch.org) Wiki!
 
-**Thursday - Sunday, 3rd-6th March 2022**, [[Hochalpines Institut HIF, Ftan|Location]]
+**Thursday - Sunday, 3rd-6th February 2022**, [[Hochalpines Institut HIF, Ftan|Location]]
 
 **Twitter and Hashtag**: **[@SoCraTes_CH](https://twitter.com/Socrates_CH)** and **[#socratesCH](https://twitter.com/hashtag/socratesch)**
 
