@@ -1,12 +1,10 @@
 # SoCraTes-CH 2020
 
-## Work in Progress...
+## 4. Februar
 
 Darragh Grealish:haus_mit_garten:  09:50 Uhr
 Awesome Weather Planned!!"
-image.png 
-image.png
-
+[[image-1.png]]
 
 :clapping:
 3
@@ -26,14 +24,10 @@ AND SUNCREME!
 
 Thorben Stangenberg  18:36 Uhr
 On Thursday i'm going to take the train at 11:32 (Gleis 7) from Bern. Who's coming along?
-image.png 
-image.png
-
+[[image-2.png]] 
 
 :+1:
 1
-
-
 
 
 3 Antworten
@@ -81,6 +75,8 @@ Elon rocks :leichtes_lächeln:
 1
 
 
+## 5. Februar
+
 patbaumgartner  06:34 Uhr
 I just sent out last minute information for all who are joining us on Thursday in Ftan. Make sure you read the info emails with packing hints to get prepared and you might join @thorben at the Zurich HB. Looking forward to see you all!
 
@@ -100,14 +96,11 @@ Is the 12:37h train at Zürich main station the one to take? (to be honest I did
 
 Darragh Grealish:haus_mit_garten:  16:51 Uhr
 Here, in the Google sheets
-Image from Android 
-Image from Android
-
+[[image-3.jpg]]
 
 16:52 Uhr
 Not obvious, but there is an SBB link and q/a of who wants to join
-Image from Android 
-Image from Android
+[[image-4.jpg]]
 
 
 16:52 Uhr
@@ -129,15 +122,14 @@ vor 25 TagenThread ansehen
 Ivan Jovanovic  22:38 Uhr
 ist #socrates_ch gemeinsam mit 2 anderen beigetreten.
 
+
+## 6. Februar
+
 Darragh Grealish:haus_mit_garten:  10:05 Uhr
 Getting rooms ready.. amazing morning :grinsen:
-2 Dateien 
-61676
 
-
-61666
-
-
+[[image-5.jpg]]
+[[image-6.jpg]]
 
 
 2 Antworten
@@ -151,14 +143,12 @@ ist #socrates_ch beigetreten.
 
 Pablo Escodebar  16:42 Uhr
 Woop Woop! There is a schedule for tomorrow!!
-image.png 
-image.png
+[[image-7.png]]
 
 
 16:42 Uhr
 ...and for Saturday!
-image.png 
-image.png
+[[image-8.png]]
 
 
 
@@ -174,8 +164,7 @@ ist #socrates_ch gemeinsam mit Vasiliki Anagn beigetreten.
 
 patbaumgartner  09:56 Uhr
 The agenda of the day
-IMG_20200207_095533.jpg 
-IMG_20200207_095533.jpg
+[[image-9.jpg]]
 
 
 :+1:
@@ -209,32 +198,25 @@ It's a "Solved problem" inherit good SW design
 
 11:57 Uhr
 2 Dateien 
-61811
-
-
-61810
+[[image-10.jpg]]
+[[image-11.jpg]]
 
 
 
 Busykoala  11:58 Uhr
-IMG_20200207_115800.jpg 
-IMG_20200207_115800.jpg
+[[image-12.jpg]]
 
 
 
 petergfader  12:13 Uhr
 Collaboration levels for Product Teams 
-Image from iOS 
-Image from iOS
-
+[[image-13.jpg]]
 
 
 petergfader  12:23 Uhr
 Notes from Extended Conway's Law
 PDF 
-Extended Conway‘s Law - Notes.pdf
-1 MB PDF— Zum Anzeigen klicken
-
+[[Extended Conway‘s Law - Notes.pdf]]
 
 
 3 Antworten
@@ -243,9 +225,7 @@ Letzte Antwort vor 23 TagenThread ansehen
 petergfader  12:24 Uhr
 Notes from: What To Measure In Your Teams
 PDF 
-What to measure in the teams And why - Notes.pdf
-1 MB PDF— Zum Anzeigen klicken
-
+[[What to measure in the teams And why - Notes.pdf]]
 
 
 Darragh Grealish:haus_mit_garten:  14:16 Uhr
